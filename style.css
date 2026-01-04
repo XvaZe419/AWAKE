@@ -1,0 +1,113 @@
+/* Сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+/* Секции */
+.section {
+    padding: 40px 15px;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.section.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* WAKE UP */
+.wakeup {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.wakeup .btn-consult {
+    display: inline-block;
+    padding: 18px 35px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.wakeup .btn-consult:hover {
+    background: #444;
+    color: #fff;
+}
+
+/* ТАЙПИНГ эффект */
+.typing {
+    display: inline-block;
+    border-right: 2px solid #fff;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+    .hero {
+        height: 70vh;
+        padding: 0 10px;
+    }
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    .section {
+        padding: 25px 15px;
+    }
+    .section h2 {
+        font-size: 1.8rem;
+    }
+    .section p {
+        font-size: 1.25rem; /* чуть больше для удобного чтения */
+    }
+    .wakeup .btn-consult {
+        padding: 20px 30px;
+        font-size: 1.3rem;
+    }
+}
